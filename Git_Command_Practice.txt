@@ -1,0 +1,11 @@
+Module 19 Discussion Board
+Student: Megan Patricia Copple
+Course: Database Management
+
+This file was uploaded using Git Command Line.
+
+Commands used:
+git clone https://github.com/megancopple/Module19Discussion.git
+git add .
+git commit -m "Added Git_Command_Practice.txt"
+git push origin main
